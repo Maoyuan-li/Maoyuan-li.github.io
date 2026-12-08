@@ -1,0 +1,36 @@
+locale: "zh-CN"
+title: "Maoyuan Li"
+title_separator: "-"
+name: "Maoyuan Li"
+description: "Maoyuan Li 的个人主页"
+url: "https://limaoyuan.win"
+baseurl: ""
+repository: "Maoyuan-li/Maoyuan-li.github.io"
+site_theme: "default"
+
+author:
+  name: "Maoyuan Li"
+  bio: "个人主页"
+  avatar: ""
+  location: ""
+  employer: ""
+  email: ""
+  github: "Maoyuan-li"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-sitemap
+
+remote_theme: academicpages/academicpages.github.io
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
