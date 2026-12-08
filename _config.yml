@@ -22,7 +22,7 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
-remote_theme: academicpages/academicpages.github.io
+remote_theme: academicpages/academicpages.github.io@v0.8.2
 
 markdown: kramdown
 highlighter: rouge
